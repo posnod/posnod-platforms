@@ -23,7 +23,7 @@ export default function KategoriList({ selectedTopic }) {
             className="flex items-start justify-between gap-4 p-3 rounded-2xl hover:bg-gray-50 transition-colors cursor-pointer"
           >
             <div className="flex items-start gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[14px] bg-[#F8F9FA]">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-16 bg-secondary">
                 <svg
                   width="24"
                   height="24"
